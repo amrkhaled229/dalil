@@ -10,7 +10,7 @@ import httpx
 import pytest
 
 from dalil.bench import draft, review
-from dalil.bench.draft import DraftError, DraftTask, GeminiClient, build_prompt, plan_tasks
+from dalil.bench.draft import DraftError, DraftTask, GeminiClient, QuotaExhausted, build_prompt, plan_tasks
 from dalil.experiments import e0
 from dalil.text.lexicon import DIALECTS, MARKERS, PROMPT_EXAMPLES, dialect_markers, health_synonyms
 
@@ -102,6 +102,21 @@ def test_gemini_client_raises_on_bad_responses() -> None:
     client, _, _ = _gemini([httpx.Response(200, json={"candidates": []})])
     with pytest.raises(DraftError, match="no JSON"):
         client.generate_json("p", {}, 0.9)
+
+
+def test_gemini_client_stops_at_once_when_the_daily_quota_is_used_up(tmp_path: Path) -> None:
+    violation = {"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier", "quotaValue": "20"}
+    error = {"error": {"code": 429, "details": [{"@type": "QuotaFailure", "violations": [violation]}]}}
+    client, seen, sleeps = _gemini([httpx.Response(429, json=error)] * 3)
+    with pytest.raises(QuotaExhausted):
+        client.generate_json("p", {}, 0.9)
+    assert len(seen) == 1 and sleeps == []  # no retries
+    chunks = {"who:sheet-0#s0c0": _chunk("sheet-0", 0)}
+    tasks = [DraftTask(f"dev-0001-{d}", "who:sheet-0#s0c0", "sheet-0", "dev", d, "medium", False, False)
+             for d in DIALECTS]  # fmt: skip
+    with pytest.raises(QuotaExhausted):  # the run stops instead of failing task after task
+        draft.draft_queries(tasks, chunks, client, tmp_path / "drafts.jsonl")
+    assert len(seen) == 2
 
 
 def test_drafting_resumes(tmp_path: Path) -> None:

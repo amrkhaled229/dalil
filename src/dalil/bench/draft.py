@@ -213,6 +213,23 @@ class DraftError(Exception):
     """Gemini gave no usable draft."""
 
 
+class QuotaExhausted(DraftError):
+    """The daily request quota is used up: retrying before it resets (midnight Pacific) is pointless."""
+
+
+def _daily_quota_hit(response: httpx.Response) -> bool:
+    try:
+        details = response.json()["error"]["details"]
+    except (ValueError, KeyError, TypeError):
+        return False
+    return any(
+        "PerDay" in str(violation.get("quotaId", ""))
+        for detail in details
+        if isinstance(detail, dict)
+        for violation in detail.get("violations", [])
+    )
+
+
 class GeminiClient:
     """generateContent over REST with JSON output; waits between calls and backs off on 429/5xx."""
 
@@ -250,6 +267,8 @@ class GeminiClient:
             self._calls += 1
             url = self.URL.format(model=self.model)
             response = self.client.post(url, headers={"x-goog-api-key": self._key}, json=body, timeout=90)
+            if response.status_code == 429 and _daily_quota_hit(response):
+                raise QuotaExhausted(f"the daily request quota for {self.model} is used up")
             if response.status_code in self.RETRY and attempt < self.max_retries:
                 log.warning("Gemini returned %d, retrying", response.status_code)
                 continue
@@ -296,6 +315,8 @@ def draft_queries(
                 query = str(result["query"]).strip()
                 if not query or result.get("type") not in QUERY_TYPES:
                     raise DraftError(f"incomplete draft: {result}")
+            except QuotaExhausted:
+                raise  # every later task would fail too; what is drafted so far is already saved
             except (DraftError, KeyError, httpx.HTTPError) as error:
                 failed += 1
                 in_a_row += 1

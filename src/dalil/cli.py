@@ -153,7 +153,11 @@ def _queries(args: argparse.Namespace) -> int:
                 model=args.model or draft.MODEL,
                 delay=args.delay,
             )
-            done, failed = draft.draft_queries(tasks, chunks, client, paths.drafts, args.limit)
+            try:
+                done, failed = draft.draft_queries(tasks, chunks, client, paths.drafts, args.limit)
+            except draft.QuotaExhausted as error:
+                print(f"stopped: {error}; it resets at midnight Pacific. The drafts so far are saved.")
+                return 2
         print(f"drafted {done}, failed {failed}; drafts in {paths.drafts} (rerun to retry the failures)")
         return 1 if failed else 0
 
