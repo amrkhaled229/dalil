@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "source_repo": "ForgeIt3D",
+    "source_commit": "b2f24619a1c6b53e9e6887e6ccbcf66ca9e75633",
+    "source_files_modified": false,
+    "source_files": [
+      "apps/web/src/lib/search.ts",
+      "packages/domain/src/text.ts"
+    ],
+    "node": "26.10.0",
+    "unicode": "17.0",
+    "generated": "2026-12-02"
+  },
+  "synonyms": [
+    [
+      "headset",
+      "headphone",
+      "earphone"
+    ],
+    [
+      "keychain",
+      "keyring",
+      "keyfob"
+    ],
+    [
+      "gift",
+      "present"
+    ],
+    [
+      "organiser",
+      "organizer",
+      "tidy"
+    ],
+    [
+      "clicker",
+      "fidget"
+    ],
+    [
+      "colour",
+      "color"
+    ],
+    [
+      "هدية",
+      "هدايا"
+    ],
+    [
+      "سماعة",
+      "سماعات",
+      "هيدفون",
+      "هيدسيت"
+    ],
+    [
+      "ميدالية",
+      "ميداليات"
+    ],
+    [
+      "حامل",
+      "حوامل",
+      "ستاند"
+    ],
+    [
+      "منظم",
+      "منظمات"
+    ],
+    [
+      "مكتب",
+      "مكاتب"
+    ],
+    [
+      "لعبة",
+      "ألعاب",
+      "جيمنج"
+    ],
+    [
+      "قطة",
+      "قطط"
+    ],
+    [
+      "سيارة",
+      "سيارات"
+    ]
+  ],
+  "texts": [
+    {
+      "input": "أحمد",
+      "normalise": "احمد",
+      "normaliseForSearch": "احمد",
+      "toWesternDigits": "أحمد"
+    },
+    {
+      "input": "إحمد",
+      "normalise": "احمد",
+      "normaliseForSearch": "احمد",
+      "toWesternDigits": "إحمد"
+    },
+    {
+      "input": "احمد",
+      "normalise": "احمد",
+      "normaliseForSearch": "احمد",
+      "toWesternDigits": "احمد"
+    },
+    {
+      "input": "آمنة",
+      "normalise": "امنه",
+      "normaliseForSearch": "امنه",
+      "toWesternDigits": "آمنة"
+    },
+    {
+      "input": "ٱلحمد لله",
+      "normalise": "الحمد لله",
+      "normaliseForSearch": "الحمد لله",
+      "toWesternDigits": "ٱلحمد لله"
+    },
+    {
+      "input": "مكتبة",
+      "normalise": "مكتبه",
+      "normaliseForSearch": "مكتبه",
+      "toWesternDigits": "مكتبة"
+    },
+    {
+      "input": "مكتبه",
+      "normalise": "مكتبه",
+      "normaliseForSearch": "مكتبه",
+      "toWesternDigits": "مكتبه"
+    },
+    {
+      "input": "مُسْتَشْفَى",
+      "normalise": "مستشفي",
+      "normaliseForSearch": "مستشفي",
+      "toWesternDigits": "مُسْتَشْفَى"
+    },
+    {
+      "input": "حمّى",
+      "normalise": "حمي",
+      "normaliseForSearch": "حمي",
+      "toWesternDigits": "حمّى"
+    },
+    {
+      "input": "ذَٰلِكَ",
+      "normalise": "ذلك",
+      "normaliseForSearch": "ذلك",
+      "toWesternDigits": "ذَٰلِكَ"
+    },
+    {
+      "input": "صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ",
+      "normalise": "صلي الله عليه وسلم",
+      "normaliseForSearch": "صلي الله عليه وسلم",
+      "toWesternDigits": "صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ"
+    },
+    {
+      "input": "الْكِتَٰبُ ۛ لَا رَيْبَ ۛ فِيهِ",
+      "normalise": "الكتب لا ريب فيه",
+      "normaliseForSearch": "الكتب لا ريب فيه",
+      "toWesternDigits": "الْكِتَٰبُ ۛ لَا رَيْبَ ۛ فِيهِ"
+    },
+    {
+      "input": "مـــرحـــبـــا",
+      "normalise": "مرحبا",
+      "normaliseForSearch": "مرحبا",
+      "toWesternDigits": "مـــرحـــبـــا"
+    },
+    {
+      "input": "ـ",
+      "normalise": "",
+      "normaliseForSearch": "",
+      "toWesternDigits": "ـ"
+    },
+    {
+      "input": "سؤال مسئول مسؤول شيء هيئة",
+      "normalise": "سوال مسيول مسوول شيء هييه",
+      "normaliseForSearch": "سوال مسيول مسوول شيء هييه",
+      "toWesternDigits": "سؤال مسئول مسؤول شيء هيئة"
+    },
+    {
+      "input": "إسهال وإمساك",
+      "normalise": "اسهال وامساك",
+      "normaliseForSearch": "اسهال وامساك",
+      "toWesternDigits": "إسهال وإمساك"
+    },
+    {
+      "input": "عندي ١٢٣ سنة و ۴۵ يوم",
+      "normalise": "عندي ١٢٣ سنه و ۴۵ يوم",
+      "normaliseForSearch": "عندي 123 سنه و 45 يوم",
+      "toWesternDigits": "عندي 123 سنة و 45 يوم"
+    },
+    {
+      "input": "٣٫٥ ملغ",
+      "normalise": "٣ ٥ ملغ",
+      "normaliseForSearch": "3٫5 ملغ",
+      "toWesternDigits": "3٫5 ملغ"
+    },
+    {
+      "input": "COVID-19 كوفيد-١٩",
+      "normalise": "covid 19 كوفيد ١٩",
+      "normaliseForSearch": "covid-19 كوفيد-19",
+      "toWesternDigits": "COVID-19 كوفيد-19"
+    },
+    {
+      "input": "ﺍﻟﺒﻴﺌﺔ ﺍﻟﻤﺪﺭﺳﻴﺔ",
+      "normalise": "البييه المدرسيه",
+      "normaliseForSearch": "البييه المدرسيه",
+      "toWesternDigits": "ﺍﻟﺒﻴﺌﺔ ﺍﻟﻤﺪﺭﺳﻴﺔ"
+    },
+    {
+      "input": "ﻣﺴﺘﺸﻔﻰ",
+      "normalise": "مستشفي",
+      "normaliseForSearch": "مستشفي",
+      "toWesternDigits": "ﻣﺴﺘﺸﻔﻰ"
+    },
+    {
+      "input": "ﻻ",
+      "normalise": "لا",
+      "normaliseForSearch": "لا",
+      "toWesternDigits": "ﻻ"
+    },
+    {
+      "input": "ﷺ",
+      "normalise": "صلي الله عليه وسلم",
+      "normaliseForSearch": "صلي الله عليه وسلم",
+      "toWesternDigits": "ﷺ"
+    },
+    {
+      "input": "ڤيتامين گ",
+      "normalise": "ڤيتامين گ",
+      "normaliseForSearch": "ڤيتامين گ",
+      "toWesternDigits": "ڤيتامين گ"
+    },
+    {
+      "input": "Café Déjà-vu, NAÏVE résumé!",
+      "normalise": "cafe deja vu naive resume",
+      "normaliseForSearch": "café déjà-vu, naïve résumé!",
+      "toWesternDigits": "Café Déjà-vu, NAÏVE résumé!"
+    },
+    {
+      "input": "HEADSETS & Organisers",
+      "normalise": "headsets organisers",
+      "normaliseForSearch": "headsets & organisers",
+      "toWesternDigits": "HEADSETS & Organisers"
+    },
+    {
+      "input": "ΟΔΟΣ",
+      "normalise": "οδος",
+      "normaliseForSearch": "οδος",
+      "toWesternDigits": "ΟΔΟΣ"
+    },
+    {
+      "input": "İstanbul",
+      "normalise": "istanbul",
+      "normaliseForSearch": "i̇stanbul",
+      "toWesternDigits": "İstanbul"
+    },
+    {
+      "input": "  عندي   سخونية\tمن امبارح\n",
+      "normalise": "عندي سخونيه من امبارح",
+      "normaliseForSearch": "عندي سخونيه من امبارح",
+      "toWesternDigits": "  عندي   سخونية\tمن امبارح\n"
+    },
+    {
+      "input": " ضغط الدم ",
+      "normalise": "ضغط الدم",
+      "normaliseForSearch": "ضغط الدم",
+      "toWesternDigits": " ضغط الدم "
+    },
+    {
+      "input": "﻿سعال",
+      "normalise": "سعال",
+      "normaliseForSearch": "سعال",
+      "toWesternDigits": "﻿سعال"
+    },
+    {
+      "input": "بطني‌بتوجعني",
+      "normalise": "بطني بتوجعني",
+      "normaliseForSearch": "بطني‌بتوجعني",
+      "toWesternDigits": "بطني‌بتوجعني"
+    },
+    {
+      "input": "xy",
+      "normalise": "x y",
+      "normaliseForSearch": "xy",
+      "toWesternDigits": "xy"
+    },
+    {
+      "input": "a\u001cb",
+      "normalise": "a b",
+      "normaliseForSearch": "a\u001cb",
+      "toWesternDigits": "a\u001cb"
+    },
+    {
+      "input": "الضغط/السكر — ٣ مرات؟",
+      "normalise": "الضغط السكر ٣ مرات",
+      "normaliseForSearch": "الضغط/السكر — 3 مرات؟",
+      "toWesternDigits": "الضغط/السكر — 3 مرات؟"
+    },
+    {
+      "input": "الحمى؟ والسعال!!",
+      "normalise": "الحمي والسعال",
+      "normaliseForSearch": "الحمي؟ والسعال!!",
+      "toWesternDigits": "الحمى؟ والسعال!!"
+    },
+    {
+      "input": "🤒 سخونية",
+      "normalise": "سخونيه",
+      "normaliseForSearch": "🤒 سخونيه",
+      "toWesternDigits": "🤒 سخونية"
+    },
+    {
+      "input": "ٌ",
+      "normalise": "",
+      "normaliseForSearch": "",
+      "toWesternDigits": "ٌ"
+    },
+    {
+      "input": "",
+      "normalise": "",
+      "normaliseForSearch": "",
+      "toWesternDigits": ""
+    },
+    {
+      "input": "   ",
+      "normalise": "",
+      "normaliseForSearch": "",
+      "toWesternDigits": "   "
+    }
+  ],
+  "stem": [
+    {
+      "input": "المستشفى",
+      "output": "مستشفى"
+    },
+    {
+      "input": "المستشفي",
+      "output": "مستشفي"
+    },
+    {
+      "input": "والدواء",
+      "output": "دواء"
+    },
+    {
+      "input": "بالسكر",
+      "output": "سكر"
+    },
+    {
+      "input": "فالطبيب",
+      "output": "طبيب"
+    },
+    {
+      "input": "كالعادة",
+      "output": "عادة"
+    },
+    {
+      "input": "للمريض",
+      "output": "مريض"
+    },
+    {
+      "input": "الضغط",
+      "output": "ضغط"
+    },
+    {
+      "input": "الدم",
+      "output": "الدم"
+    },
+    {
+      "input": "الاسهال",
+      "output": "اسهال"
+    },
+    {
+      "input": "التطعيمات",
+      "output": "تطعيم"
+    },
+    {
+      "input": "اللقاحات",
+      "output": "لقاح"
+    },
+    {
+      "input": "سماعات",
+      "output": "سماع"
+    },
+    {
+      "input": "ممرضات",
+      "output": "ممرض"
+    },
+    {
+      "input": "حالات",
+      "output": "حال"
+    },
+    {
+      "input": "والات",
+      "output": "ات"
+    },
+    {
+      "input": "لقاح",
+      "output": "لقاح"
+    },
+    {
+      "input": "سخونية",
+      "output": "سخونية"
+    },
+    {
+      "input": "مستشفى2",
+      "output": "مستشفى2"
+    },
+    {
+      "input": "holders",
+      "output": "holder"
+    },
+    {
+      "input": "boxes",
+      "output": "box"
+    },
+    {
+      "input": "batteries",
+      "output": "battery"
+    },
+    {
+      "input": "dishes",
+      "output": "dish"
+    },
+    {
+      "input": "classes",
+      "output": "class"
+    },
+    {
+      "input": "glass",
+      "output": "glass"
+    },
+    {
+      "input": "virus",
+      "output": "viru"
+    },
+    {
+      "input": "diabetes",
+      "output": "diabete"
+    },
+    {
+      "input": "bus",
+      "output": "bus"
+    },
+    {
+      "input": "Holders",
+      "output": "Holders"
+    },
+    {
+      "input": "covid19",
+      "output": "covid19"
+    },
+    {
+      "input": "",
+      "output": ""
+    }
+  ],
+  "oneEdit": [
+    {
+      "a": "headset",
+      "b": "headest",
+      "output": false
+    },
+    {
+      "a": "organiser",
+      "b": "orgnaiser",
+      "output": false
+    },
+    {
+      "a": "سخونيه",
+      "b": "سخونية",
+      "output": true
+    },
+    {
+      "a": "حمى",
+      "b": "حمي",
+      "output": true
+    },
+    {
+      "a": "كحه",
+      "b": "كحة",
+      "output": true
+    },
+    {
+      "a": "اسهال",
+      "b": "إسهال",
+      "output": true
+    },
+    {
+      "a": "مستشفي",
+      "b": "مستشفى",
+      "output": true
+    },
+    {
+      "a": "ضغط",
+      "b": "ضغظ",
+      "output": true
+    },
+    {
+      "a": "سكري",
+      "b": "السكري",
+      "output": false
+    },
+    {
+      "a": "abc",
+      "b": "abc",
+      "output": true
+    },
+    {
+      "a": "abc",
+      "b": "abcd",
+      "output": true
+    },
+    {
+      "a": "abcd",
+      "b": "abc",
+      "output": true
+    },
+    {
+      "a": "abc",
+      "b": "abd",
+      "output": true
+    },
+    {
+      "a": "abc",
+      "b": "ade",
+      "output": false
+    },
+    {
+      "a": "abcdef",
+      "b": "abdcef",
+      "output": false
+    },
+    {
+      "a": "kitten",
+      "b": "sitting",
+      "output": false
+    },
+    {
+      "a": "a",
+      "b": "b",
+      "output": true
+    },
+    {
+      "a": "",
+      "b": "",
+      "output": true
+    },
+    {
+      "a": "",
+      "b": "a",
+      "output": true
+    },
+    {
+      "a": "",
+      "b": "ab",
+      "output": false
+    }
+  ],
+  "queryTerms": [
+    {
+      "input": "headsets for gaming",
+      "output": [
+        [
+          "headset",
+          "headphone",
+          "earphone"
+        ],
+        [
+          "for"
+        ],
+        [
+          "gaming"
+        ]
+      ]
+    },
+    {
+      "input": "سماعات للسيارة",
+      "output": [
+        [
+          "سماعه",
+          "سماع",
+          "هيدفون",
+          "هيدسيت"
+        ],
+        [
+          "سياره",
+          "سيار"
+        ]
+      ]
+    },
+    {
+      "input": "هدايا العيد",
+      "output": [
+        [
+          "هديه",
+          "هدايا"
+        ],
+        [
+          "عيد"
+        ]
+      ]
+    },
+    {
+      "input": "orgnaiser",
+      "output": [
+        [
+          "orgnaiser"
+        ]
+      ]
+    },
+    {
+      "input": "ميداليات المفاتيح",
+      "output": [
+        [
+          "ميداليه",
+          "ميدالي"
+        ],
+        [
+          "مفاتيح"
+        ]
+      ]
+    },
+    {
+      "input": "عربية",
+      "output": [
+        [
+          "عربيه"
+        ]
+      ]
+    },
+    {
+      "input": "قطط وكلاب",
+      "output": [
+        [
+          "قطه",
+          "قطط"
+        ],
+        [
+          "وكلاب"
+        ]
+      ]
+    },
+    {
+      "input": "Colour",
+      "output": [
+        [
+          "colour",
+          "color"
+        ]
+      ]
+    },
+    {
+      "input": "بطني بتوجعني من امبارح",
+      "output": [
+        [
+          "بطني"
+        ],
+        [
+          "بتوجعني"
+        ],
+        [
+          "من"
+        ],
+        [
+          "امبارح"
+        ]
+      ]
+    },
+    {
+      "input": "",
+      "output": []
+    }
+  ]
+}

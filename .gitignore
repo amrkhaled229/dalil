@@ -1,0 +1,39 @@
+# Secrets: never commit. Copy .env.example to .env and fill it in.
+.env
+.env.*
+!.env.example
+
+# Personal planning notes and outreach drafts (they hold application details; not for the public repo)
+PLAN.md
+PLANNING_PROMPT.md
+outreach/
+
+# Data that must not be published: raw fetched pages and anything derived from them that carries source text
+data/raw/
+data/interim/
+
+# Model weights and training artefacts (published on Hugging Face instead)
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

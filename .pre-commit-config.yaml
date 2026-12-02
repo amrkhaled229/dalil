@@ -1,0 +1,27 @@
+# Hooks run the same pinned tools as CI, through uv, so nothing is downloaded from elsewhere.
+# Install once with `make setup` (or `uv run pre-commit install`).
+repos:
+  - repo: local
+    hooks:
+      - id: forbid-env-files
+        name: Do not commit .env files (use .env.example)
+        entry: .env files hold secrets and must not be committed
+        language: fail
+        files: '(^|/)\.env(\..+)?$'
+        exclude: '(^|/)\.env\.example$'
+      - id: ruff-check
+        name: ruff check
+        entry: uv run ruff check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format
+        language: system
+        types: [python]
+      - id: pytest
+        name: pytest
+        entry: uv run pytest
+        language: system
+        pass_filenames: false
+        always_run: true
