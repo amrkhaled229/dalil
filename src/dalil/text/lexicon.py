@@ -14,7 +14,7 @@ from __future__ import annotations
 from collections.abc import Iterable
 from dataclasses import dataclass
 
-from dalil.text.normalise import normalise, synonym_index, to_western_digits
+from dalil.text.normalise import normalise, stem, synonym_index, to_western_digits
 
 DIALECTS = ("msa", "egy", "glf", "lev")
 DIALECT_NAMES = {
@@ -24,23 +24,24 @@ DIALECT_NAMES = {
     "lev": "Levantine Arabic",
 }
 
-# Words a writer of that dialect uses and an MSA writer doesn't. Some are shared by two dialects (مش: Egyptian
-# and Levantine; ليش: Gulf and Levantine; عشان: Egyptian and Gulf), so a marker counts for each dialect it is
-# listed under.
+# Words a writer of that dialect uses and an MSA writer doesn't. Some are shared (مش: Egyptian and Levantine;
+# ليش: Gulf and Levantine; عشان: Egyptian and Gulf; اللي and لازم: all three), so a marker counts for each
+# dialect it is listed under.
 MARKERS: dict[str, tuple[str, ...]] = {
     "egy": (
         "إيه", "ايه", "عايز", "عايزة", "عاوز", "ازاي", "إزاي", "فين", "إمتى", "امتى", "ليه", "كده", "دلوقتي",
         "مش", "أوي", "اوي", "عشان", "علشان", "بتاع", "بتاعة", "حاجة", "ده", "دي", "خالص", "بقى",
-        "سخونية", "ترجيع", "بيرجع", "زوري", "هرش", "عيل", "عيال",
+        "سخونية", "ترجيع", "بيرجع", "زوري", "هرش", "عيل", "عيال", "عيان", "اللي", "لازم", "اودي",
     ),
     "glf": (
         "وش", "ايش", "شلون", "ليش", "أبي", "ابي", "أبغى", "ابغى", "ابغي", "الحين", "وايد", "زين", "كذا",
         "يعورني", "تعورني", "يعور", "مب", "مو", "ترى", "عشان", "شي", "هذي", "ياهل", "عيالي", "بزر", "عوار",
+        "اللي", "لازم", "اودي", "توه",
     ),
     "lev": (
         "شو", "بدي", "بدك", "بدها", "هلق", "هلأ", "هيك", "كتير", "منيح", "منيحة", "عم", "ليش", "وين", "مش",
         "هاد", "هاي", "تبع", "لسا", "لسه", "شي", "يوجعني", "بيوجعني", "كيفو", "برغش", "زلعومي", "حكاك",
-        "هلكان",
+        "هلكان", "يلي", "اللي", "لازم",
     ),
 }  # fmt: skip
 
@@ -222,4 +223,7 @@ def dialect_markers(text: str) -> dict[str, list[str]]:
     """For each dialect, the marker words in `text`. An MSA query should have none. Many dialect health words
     (حرارة، دكتور) are also MSA, so they don't count here; the reviewer judges a dialect's word choice."""
     words = _fold(text).split()
-    return {dialect: [w for w in words if w in _MARKER_SETS[dialect]] for dialect in ("egy", "glf", "lev")}
+    return {
+        dialect: [w for w in words if w in _MARKER_SETS[dialect] or stem(w) in _MARKER_SETS[dialect]]
+        for dialect in ("egy", "glf", "lev")
+    }

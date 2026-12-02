@@ -32,7 +32,7 @@ Volunteer queries (≈50, written from scenario cards with consent; see `docs/co
 
 A dialect query must read as that dialect throughout: in its words, its grammar (the verb prefixes بـ and عم, negation with مش or ما…ش, question words) and its spelling. **MSA with one dialect word dropped in is the most common failure. Reject it or rewrite it.** MSA queries are plain, everyday MSA, not the passage's formal phrasing.
 
-The marker lists drive the automatic check (§6, item 2). Some markers belong to two dialects, and they count for both: مش (Egyptian, Levantine), ليش (Gulf, Levantine), عشان (Egyptian, Gulf) and شي (Gulf, Levantine).
+The marker lists drive the automatic check (§6, item 2). Some markers are shared, and they count for each dialect they belong to: مش (Egyptian, Levantine), ليش and شي (Gulf, Levantine), عشان (Egyptian, Gulf), and اللي and لازم (all three). A marker also matches with the article attached (العيل).
 
 ### Modern Standard Arabic (msa)
 
@@ -42,21 +42,21 @@ The marker lists drive the automatic check (§6, item 2). Some markers belong to
 
 ### Egyptian Arabic (egy)
 
-- Markers: إيه، ايه، عايز، عايزة، عاوز، ازاي، إزاي، فين، إمتى، امتى، ليه، كده، دلوقتي، مش، أوي، اوي، عشان، علشان، بتاع، بتاعة، حاجة، ده، دي، خالص، بقى، سخونية، ترجيع، بيرجع، زوري، هرش، عيل، عيال
+- Markers: إيه، ايه، عايز، عايزة، عاوز، ازاي، إزاي، فين، إمتى، امتى، ليه، كده، دلوقتي، مش، أوي، اوي، عشان، علشان، بتاع، بتاعة، حاجة، ده، دي، خالص، بقى، سخونية، ترجيع، بيرجع، زوري، هرش، عيل، عيال، عيان، اللي، لازم، اودي
 - Grammar: بـ + present (بيوجعني، بتعمل), هـ for the future (هروح), negation مش / ما…ش (ماعرفش).
 - Good: «ابني عنده سخونية من امبارح ومش راضي ياكل اعمل ايه» · «ازاي اعرف ان عندي السكر» · «الناموس بينقل حمى الضنك ازاي»
 - Reject: «ما هي أعراض مرض السكري عشان أعرف» (MSA with one Egyptian word).
 
 ### Gulf Arabic (glf)
 
-- Markers: وش، ايش، شلون، ليش، أبي، ابي، أبغى، ابغى، ابغي، الحين، وايد، زين، كذا، يعورني، تعورني، يعور، مب، مو، ترى، عشان، شي، هذي، ياهل، عيالي، بزر، عوار
+- Markers: وش، ايش، شلون، ليش، أبي، ابي، أبغى، ابغى، ابغي، الحين، وايد، زين، كذا، يعورني، تعورني، يعور، مب، مو، ترى، عشان، شي، هذي، ياهل، عيالي، بزر، عوار، اللي، لازم، اودي، توه
 - Grammar: negation مو / مب / ما, the future with بـ (بروح), "I want" as أبي / أبغى.
 - Good: «وش اسوي اذا ولدي حرارته مرتفعة من يومين» · «شلون اعرف اني مصاب بالسكر» · «ابي اعرف وش اعراض حمى الضنك»
 - Reject: «ما هي طرق الوقاية من الكوليرا الحين».
 
 ### Levantine Arabic (lev)
 
-- Markers: شو، بدي، بدك، بدها، هلق، هلأ، هيك، كتير، منيح، منيحة، عم، ليش، وين، مش، هاد، هاي، تبع، لسا، لسه، شي، يوجعني، بيوجعني، كيفو، برغش، زلعومي، حكاك، هلكان
+- Markers: شو، بدي، بدك، بدها، هلق، هلأ، هيك، كتير، منيح، منيحة، عم، ليش، وين، مش، هاد، هاي، تبع، لسا، لسه، شي، يوجعني، بيوجعني، كيفو، برغش، زلعومي، حكاك، هلكان، يلي، اللي، لازم
 - Grammar: عم + present for "is doing" (عم يوجعني), بـ + present (بعرف), negation مش / ما.
 - Good: «ابني سخن من مبارح وما عم ياكل شو لازم أعمل» · «كيف بعرف إذا عندي سكري» · «شو أعراض حمى الضنك بدي أعرف»
 - Reject: «ما هي مضاعفات ارتفاع ضغط الدم شو».
