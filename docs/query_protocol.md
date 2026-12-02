@@ -106,7 +106,7 @@ Everyday words for common health concepts. The drafting prompt asks for everyday
 
 ## 5. The drafting prompt
 
-Model `gemini-3.8-flash`, temperature 0.9, JSON output against a schema (`query`, `answer_span`, and `type` from a fixed list). There is one call per (chunk, dialect), with about 6 s between calls on the free tier. The template:
+Model `gemini-4-hydrogen` (chosen over `gemini-3.8-flash` and `gemini-3.5-flash` on 2 December 2026: both were overloaded that day, and in the pilot 3.5-flash put Egyptian words into an MSA query), temperature 0.9, JSON output against a schema (`query`, `answer_span`, and `type` from a fixed list). There is one call per (chunk, dialect), with about 6 s between calls on the free tier. The template:
 
 ```text
 You are helping to build a test set for Arabic health-information search. The passage below comes from a WHO fact sheet in Arabic.

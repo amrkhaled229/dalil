@@ -29,7 +29,7 @@ from dalil.text.lexicon import DIALECT_NAMES, DIALECTS, PROMPT_EXAMPLES
 
 log = logging.getLogger(__name__)
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-4-hydrogen"
 TEMPERATURE = 0.9
 SEED = 13
 CHUNKS_PER_SPLIT = {"dev": 21, "test": 84}  # x 4 dialects ≈ 420 drafts → ≈300 queries after review
@@ -278,12 +278,16 @@ def draft_queries(
     client: GeminiClient,
     out_path: Path,
     limit: int | None = None,
+    max_failures_in_a_row: int = 3,
 ) -> tuple[int, int]:
-    """Draft every task not yet in `out_path` (so an interrupted run resumes). Returns (drafted, failed)."""
+    """Draft every task not yet in `out_path` (so an interrupted run resumes). Returns (drafted, failed).
+
+    Stops early after `max_failures_in_a_row` failures in a row: by then the model is usually overloaded, and
+    each further task would spend minutes backing off. Rerun later to carry on."""
     done = _done(out_path)
     todo = [t for t in tasks if t.task_id not in done][:limit]
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    drafted = failed = 0
+    drafted = failed = in_a_row = 0
     with out_path.open("a", encoding="utf-8") as out:
         for i, task in enumerate(todo, 1):
             try:
@@ -294,8 +298,13 @@ def draft_queries(
                     raise DraftError(f"incomplete draft: {result}")
             except (DraftError, KeyError, httpx.HTTPError) as error:
                 failed += 1
+                in_a_row += 1
                 log.warning("task %s failed: %s", task.task_id, error)
+                if in_a_row >= max_failures_in_a_row:
+                    log.warning("stopping after %d failures in a row; rerun later to carry on", in_a_row)
+                    break
                 continue
+            in_a_row = 0
             row = {
                 **asdict(task),
                 "query": query,

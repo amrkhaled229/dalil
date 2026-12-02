@@ -118,6 +118,19 @@ def test_drafting_resumes(tmp_path: Path) -> None:
     assert sorted(r["task_id"] for r in rows) == sorted(t.task_id for t in tasks)
 
 
+def test_drafting_stops_after_failures_in_a_row(tmp_path: Path) -> None:
+    chunks = {"who:sheet-0#s0c0": _chunk("sheet-0", 0)}
+    tasks = [DraftTask(f"dev-0001-{d}", "who:sheet-0#s0c0", "sheet-0", "dev", d, "medium", False, False)
+             for d in DIALECTS]  # fmt: skip
+    good = {"query": "سؤال اختبار عن الحمى", "answer_span": "طلب الرعاية", "type": "fact"}
+    bad = httpx.Response(400, text="overloaded")
+    client, seen, _ = _gemini([bad, _ok(good), bad, bad, _ok(good)])
+    out = tmp_path / "drafts.jsonl"
+    # one failure, a success (the count resets), then two in a row: the fourth task is never tried
+    assert draft.draft_queries(tasks, chunks, client, out, max_failures_in_a_row=2) == (1, 3)
+    assert len(seen) == 4
+
+
 # --- lexicon ---------------------------------------------------------------------------------------------
 
 

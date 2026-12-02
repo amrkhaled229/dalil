@@ -147,7 +147,12 @@ def _queries(args: argparse.Namespace) -> int:
         import httpx
 
         with httpx.Client() as http:
-            client = draft.GeminiClient(settings.gemini_api_key.get_secret_value(), http, delay=args.delay)
+            client = draft.GeminiClient(
+                settings.gemini_api_key.get_secret_value(),
+                http,
+                model=args.model or draft.MODEL,
+                delay=args.delay,
+            )
             done, failed = draft.draft_queries(tasks, chunks, client, paths.drafts, args.limit)
         print(f"drafted {done}, failed {failed}; drafts in {paths.drafts} (rerun to retry the failures)")
         return 1 if failed else 0
@@ -238,6 +243,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     draft.add_argument("--limit", type=int, help="Draft at most this many tasks (or print as many prompts).")
     draft.add_argument("--delay", type=float, default=6.0, help="Seconds between Gemini calls (default 6).")
     draft.add_argument("--dry-run", action="store_true", help="Print the prompts instead of calling Gemini.")
+    draft.add_argument("--model", default=None, help="Gemini model (default: the protocol's).")
     query_actions.add_parser("review-sheet", help="Write the drafts and their checks to a CSV for review.")
     query_actions.add_parser("import-review", help="Turn the reviewed CSV into queries.jsonl and qrels.tsv.")
     queries.set_defaults(handler=_queries)
