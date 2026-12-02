@@ -1,0 +1,48 @@
+{
+  "source": "WHO Arabic fact sheets",
+  "listing_url": "https://www.who.int/ar/news-room/fact-sheets",
+  "parser_version": 1,
+  "max_words": 180,
+  "built": "2026-12-02",
+  "fetched_from": "2026-12-02T18:01:18+00:00",
+  "fetched_to": "2026-12-02T18:23:18+00:00",
+  "sheets_listed": 238,
+  "sheets_built": 238,
+  "fetch_failures": {},
+  "parse_failures": {},
+  "sections": 1865,
+  "chunks": 2787,
+  "words_per_chunk": {
+    "min": 4,
+    "p10": 52.0,
+    "median": 124,
+    "p90": 171.0,
+    "max": 180,
+    "total": 326226
+  },
+  "chunks_per_sheet": {
+    "min": 4,
+    "p10": 8.0,
+    "median": 11.0,
+    "p90": 15.0,
+    "max": 25,
+    "total": 2787
+  },
+  "words_per_sheet": {
+    "min": 638,
+    "p10": 968.8,
+    "median": 1367.0,
+    "p90": 1837.6,
+    "max": 3180,
+    "total": 331340
+  },
+  "published_years": {
+    "min": 2018,
+    "p10": 2022.0,
+    "median": 2025.0,
+    "p90": 2026.0,
+    "max": 2026,
+    "total": 481820
+  },
+  "low_coverage_sheets": {}
+}

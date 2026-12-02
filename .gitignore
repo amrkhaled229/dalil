@@ -6,6 +6,7 @@
 # Personal planning notes and outreach drafts (they hold application details; not for the public repo)
 PLAN.md
 PLANNING_PROMPT.md
+AGENT_PROMPT_*.md
 outreach/
 
 # Data that must not be published: raw fetched pages and anything derived from them that carries source text

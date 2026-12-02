@@ -5,6 +5,9 @@ description = "Dialect-robust Arabic health-information retrieval and RAG, with 
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "lxml>=6.2.1",
     "pydantic-settings>=2",
 ]
 
