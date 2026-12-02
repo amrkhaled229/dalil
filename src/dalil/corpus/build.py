@@ -59,6 +59,34 @@ class CorpusPaths:
         return self.benchmark / "corpus_meta.json"
 
     @property
+    def clusters(self) -> Path:
+        return self.benchmark / "sheet_clusters.json"
+
+    @property
+    def splits(self) -> Path:
+        return self.benchmark / "splits.json"
+
+    @property
+    def draft_tasks(self) -> Path:
+        return self.benchmark / "draft_tasks.jsonl"
+
+    @property
+    def queries(self) -> Path:
+        return self.benchmark / "queries.jsonl"
+
+    @property
+    def qrels(self) -> Path:
+        return self.benchmark / "qrels.tsv"
+
+    @property
+    def drafts(self) -> Path:
+        return self.interim / "query_drafts.jsonl"
+
+    @property
+    def review_sheet(self) -> Path:
+        return self.interim / "query_review.csv"
+
+    @property
     def sheets_text(self) -> Path:
         return self.interim / "who_ar_sheets.jsonl"
 

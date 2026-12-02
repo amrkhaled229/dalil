@@ -1,0 +1,970 @@
+{
+  "seed": 13,
+  "ratios": {
+    "train": 0.55,
+    "dev": 0.15,
+    "test": 0.3
+  },
+  "strata": 4,
+  "stratified_by": "n_chars (corpus_sheets.jsonl)",
+  "counts": {
+    "train": 130,
+    "dev": 36,
+    "test": 72
+  },
+  "clusters": 161,
+  "sheets": {
+    "abortion": {
+      "split": "test",
+      "cluster": "abortion"
+    },
+    "abuse-of-older-people": {
+      "split": "train",
+      "cluster": "abuse-of-older-people"
+    },
+    "adolescent-mental-health": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "adolescent-pregnancy": {
+      "split": "test",
+      "cluster": "adolescent-pregnancy"
+    },
+    "adolescents-health-risks-and-solutions": {
+      "split": "test",
+      "cluster": "adolescents-health-risks-and-solutions"
+    },
+    "ageing-and-health": {
+      "split": "train",
+      "cluster": "ageing-and-health"
+    },
+    "alcohol": {
+      "split": "train",
+      "cluster": "alcohol"
+    },
+    "ambient-outdoor-air-quality-and-health": {
+      "split": "train",
+      "cluster": "outdoor-and-household-air"
+    },
+    "anaemia": {
+      "split": "test",
+      "cluster": "anaemia"
+    },
+    "animal-bites": {
+      "split": "test",
+      "cluster": "rabies-and-bites"
+    },
+    "antibiotic-resistance": {
+      "split": "test",
+      "cluster": "amr"
+    },
+    "antimicrobial-resistance": {
+      "split": "test",
+      "cluster": "amr"
+    },
+    "anxiety-disorders": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "arsenic": {
+      "split": "dev",
+      "cluster": "arsenic"
+    },
+    "asbestos": {
+      "split": "test",
+      "cluster": "asbestos"
+    },
+    "assistive-technology": {
+      "split": "train",
+      "cluster": "disability"
+    },
+    "asthma": {
+      "split": "train",
+      "cluster": "asthma"
+    },
+    "autism-spectrum-disorders": {
+      "split": "test",
+      "cluster": "autism-spectrum-disorders"
+    },
+    "bacterial-vaginosis": {
+      "split": "test",
+      "cluster": "bacterial-vaginosis"
+    },
+    "biodiversity": {
+      "split": "train",
+      "cluster": "biodiversity"
+    },
+    "bipolar-disorder": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "birth-defects": {
+      "split": "test",
+      "cluster": "birth-defects"
+    },
+    "blindness-and-visual-impairment": {
+      "split": "train",
+      "cluster": "blindness-and-visual-impairment"
+    },
+    "blood-safety-and-availability": {
+      "split": "train",
+      "cluster": "blood-safety-and-availability"
+    },
+    "botulism": {
+      "split": "train",
+      "cluster": "botulism"
+    },
+    "breast-cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "brucellosis": {
+      "split": "train",
+      "cluster": "brucellosis"
+    },
+    "burns": {
+      "split": "train",
+      "cluster": "burns"
+    },
+    "buruli-ulcer-mycobacterium-ulcerans-infection": {
+      "split": "train",
+      "cluster": "buruli-ulcer-mycobacterium-ulcerans-infection"
+    },
+    "campylobacter": {
+      "split": "dev",
+      "cluster": "campylobacter"
+    },
+    "cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "cancer-in-children": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "candidiasis-yeast-infection": {
+      "split": "train",
+      "cluster": "candidiasis-yeast-infection"
+    },
+    "cardiovascular-diseases-cvds": {
+      "split": "train",
+      "cluster": "cardiovascular"
+    },
+    "cervical-cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "chagas-disease-american-trypanosomiasis": {
+      "split": "train",
+      "cluster": "trypanosomiasis"
+    },
+    "chikungunya": {
+      "split": "train",
+      "cluster": "chikungunya"
+    },
+    "child-maltreatment": {
+      "split": "dev",
+      "cluster": "violence-against-children"
+    },
+    "child-mortality-under-5-years": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "children-new-threats-to-health": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "children-reducing-mortality": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "chlamydia": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "cholera": {
+      "split": "test",
+      "cluster": "cholera"
+    },
+    "chromoblastomycosis": {
+      "split": "dev",
+      "cluster": "deep-mycoses"
+    },
+    "chronic-obstructive-pulmonary-disease-copd": {
+      "split": "test",
+      "cluster": "chronic-obstructive-pulmonary-disease-copd"
+    },
+    "civil-registration-and-vital-statistics": {
+      "split": "dev",
+      "cluster": "civil-registration-and-vital-statistics"
+    },
+    "climate-change-and-health": {
+      "split": "test",
+      "cluster": "climate"
+    },
+    "climate-change-heat-and-health": {
+      "split": "test",
+      "cluster": "climate"
+    },
+    "colorectal-cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "community-based-health-insurance-cbhi": {
+      "split": "train",
+      "cluster": "health-financing"
+    },
+    "comprehensive-sexuality-education": {
+      "split": "train",
+      "cluster": "comprehensive-sexuality-education"
+    },
+    "condoms": {
+      "split": "train",
+      "cluster": "contraception"
+    },
+    "coronavirus-disease-covid-19": {
+      "split": "train",
+      "cluster": "covid"
+    },
+    "corporal-punishment-and-health": {
+      "split": "dev",
+      "cluster": "violence-against-children"
+    },
+    "crimean-congo-haemorrhagic-fever": {
+      "split": "train",
+      "cluster": "crimean-congo-haemorrhagic-fever"
+    },
+    "deafness-and-hearing-loss": {
+      "split": "train",
+      "cluster": "deafness-and-hearing-loss"
+    },
+    "deliberate-events": {
+      "split": "train",
+      "cluster": "deliberate-events"
+    },
+    "dementia": {
+      "split": "dev",
+      "cluster": "dementia"
+    },
+    "dengue-and-severe-dengue": {
+      "split": "test",
+      "cluster": "dengue-and-severe-dengue"
+    },
+    "depression": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "diabetes": {
+      "split": "test",
+      "cluster": "diabetes"
+    },
+    "diarrhoeal-disease": {
+      "split": "test",
+      "cluster": "diarrhoeal-disease"
+    },
+    "dioxins-and-their-effects-on-human-health": {
+      "split": "test",
+      "cluster": "dioxins-and-their-effects-on-human-health"
+    },
+    "diphtheria": {
+      "split": "train",
+      "cluster": "diphtheria"
+    },
+    "disability-and-health": {
+      "split": "train",
+      "cluster": "disability"
+    },
+    "dracunculiasis-guinea-worm-disease": {
+      "split": "test",
+      "cluster": "dracunculiasis-guinea-worm-disease"
+    },
+    "drinking-water": {
+      "split": "train",
+      "cluster": "wash"
+    },
+    "drowning": {
+      "split": "train",
+      "cluster": "drowning"
+    },
+    "dyslipidaemia": {
+      "split": "train",
+      "cluster": "dyslipidaemia"
+    },
+    "e-coli": {
+      "split": "train",
+      "cluster": "e-coli"
+    },
+    "ebola-disease": {
+      "split": "train",
+      "cluster": "filoviruses"
+    },
+    "echinococcosis": {
+      "split": "dev",
+      "cluster": "echinococcosis"
+    },
+    "el-nino-southern-oscillation-enso": {
+      "split": "train",
+      "cluster": "el-nino-southern-oscillation-enso"
+    },
+    "electricity-in-health-care-facilities": {
+      "split": "train",
+      "cluster": "electricity-in-health-care-facilities"
+    },
+    "electronic-waste-e-waste": {
+      "split": "test",
+      "cluster": "electronic-waste-e-waste"
+    },
+    "endometriosis": {
+      "split": "dev",
+      "cluster": "endometriosis"
+    },
+    "epilepsy": {
+      "split": "test",
+      "cluster": "epilepsy"
+    },
+    "essential-medicines": {
+      "split": "test",
+      "cluster": "medicines"
+    },
+    "falls": {
+      "split": "train",
+      "cluster": "falls"
+    },
+    "family-planning-contraception": {
+      "split": "train",
+      "cluster": "contraception"
+    },
+    "female-genital-mutilation": {
+      "split": "train",
+      "cluster": "female-genital-mutilation"
+    },
+    "food-additives": {
+      "split": "test",
+      "cluster": "food-chemicals"
+    },
+    "food-safety": {
+      "split": "test",
+      "cluster": "food-chemicals"
+    },
+    "foodborne-trematode-infections": {
+      "split": "train",
+      "cluster": "foodborne-trematode-infections"
+    },
+    "fragility-fractures": {
+      "split": "test",
+      "cluster": "musculoskeletal"
+    },
+    "gambling": {
+      "split": "train",
+      "cluster": "gambling"
+    },
+    "gonorrhoea-neisseria-gonorrhoeae-infection": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "group-b-streptococcus-gbs": {
+      "split": "train",
+      "cluster": "group-b-streptococcus-gbs"
+    },
+    "guillain-barre-syndrome": {
+      "split": "test",
+      "cluster": "guillain-barre-syndrome"
+    },
+    "hantavirus": {
+      "split": "train",
+      "cluster": "hantavirus"
+    },
+    "health-care-waste": {
+      "split": "dev",
+      "cluster": "health-care-waste"
+    },
+    "health-literacy": {
+      "split": "test",
+      "cluster": "health-literacy"
+    },
+    "healthy-diet": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "heart-attack": {
+      "split": "train",
+      "cluster": "cardiovascular"
+    },
+    "hepatitis-a": {
+      "split": "train",
+      "cluster": "hepatitis"
+    },
+    "hepatitis-b": {
+      "split": "train",
+      "cluster": "hepatitis"
+    },
+    "hepatitis-c": {
+      "split": "train",
+      "cluster": "hepatitis"
+    },
+    "hepatitis-d": {
+      "split": "train",
+      "cluster": "hepatitis"
+    },
+    "hepatitis-e": {
+      "split": "train",
+      "cluster": "hepatitis"
+    },
+    "herpes-simplex-virus": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "hiv-aids": {
+      "split": "dev",
+      "cluster": "hiv"
+    },
+    "hiv-drug-resistance": {
+      "split": "dev",
+      "cluster": "hiv"
+    },
+    "household-air-pollution-and-health": {
+      "split": "train",
+      "cluster": "outdoor-and-household-air"
+    },
+    "human-papilloma-virus-and-cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "human-rights-and-health": {
+      "split": "dev",
+      "cluster": "human-rights-and-health"
+    },
+    "human-t-lymphotropic-virus-type-1": {
+      "split": "test",
+      "cluster": "human-t-lymphotropic-virus-type-1"
+    },
+    "hypertension": {
+      "split": "train",
+      "cluster": "hypertension"
+    },
+    "immunization-coverage": {
+      "split": "train",
+      "cluster": "immunization-coverage"
+    },
+    "infant-and-young-child-feeding": {
+      "split": "test",
+      "cluster": "infant-and-young-child-feeding"
+    },
+    "infertility": {
+      "split": "train",
+      "cluster": "infertility"
+    },
+    "influenza-avian-and-other-zoonotic": {
+      "split": "train",
+      "cluster": "influenza"
+    },
+    "influenza-seasonal": {
+      "split": "train",
+      "cluster": "influenza"
+    },
+    "intrauterine-devices": {
+      "split": "train",
+      "cluster": "contraception"
+    },
+    "ionizing-radiation-and-health-effects": {
+      "split": "train",
+      "cluster": "ionizing-radiation"
+    },
+    "japanese-encephalitis": {
+      "split": "train",
+      "cluster": "japanese-encephalitis"
+    },
+    "kidney-disease": {
+      "split": "train",
+      "cluster": "kidney-disease"
+    },
+    "lassa-fever": {
+      "split": "dev",
+      "cluster": "lassa-fever"
+    },
+    "lead-poisoning-and-health": {
+      "split": "train",
+      "cluster": "lead-poisoning-and-health"
+    },
+    "legionellosis": {
+      "split": "train",
+      "cluster": "legionellosis"
+    },
+    "leishmaniasis": {
+      "split": "train",
+      "cluster": "leishmaniasis"
+    },
+    "leprosy": {
+      "split": "train",
+      "cluster": "leprosy"
+    },
+    "listeriosis": {
+      "split": "train",
+      "cluster": "listeriosis"
+    },
+    "low-back-pain": {
+      "split": "test",
+      "cluster": "musculoskeletal"
+    },
+    "lung-cancer": {
+      "split": "train",
+      "cluster": "cancer"
+    },
+    "lymphatic-filariasis": {
+      "split": "train",
+      "cluster": "lymphoedema"
+    },
+    "malaria": {
+      "split": "train",
+      "cluster": "malaria"
+    },
+    "malnutrition": {
+      "split": "test",
+      "cluster": "nutrition"
+    },
+    "marburg-virus-disease": {
+      "split": "train",
+      "cluster": "filoviruses"
+    },
+    "maternal-mortality": {
+      "split": "train",
+      "cluster": "maternal-health"
+    },
+    "measles": {
+      "split": "dev",
+      "cluster": "measles"
+    },
+    "meningitis": {
+      "split": "train",
+      "cluster": "meningitis"
+    },
+    "menopause": {
+      "split": "train",
+      "cluster": "menopause"
+    },
+    "menstrual-health": {
+      "split": "test",
+      "cluster": "menstrual-health"
+    },
+    "mental-disorders": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "mental-health-at-work": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "mental-health-in-emergencies": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "mental-health-of-older-adults": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "mental-health-strengthening-our-response": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "mercury-and-health": {
+      "split": "test",
+      "cluster": "mercury-and-health"
+    },
+    "middle-east-respiratory-syndrome-coronavirus-mers-cov": {
+      "split": "train",
+      "cluster": "middle-east-respiratory-syndrome-coronavirus-mers-cov"
+    },
+    "millennium-development-goals-mdgs": {
+      "split": "test",
+      "cluster": "millennium-development-goals-mdgs"
+    },
+    "mpox": {
+      "split": "train",
+      "cluster": "mpox"
+    },
+    "multi-drug-resistant-gonorrhoea": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "multiple-sclerosis": {
+      "split": "train",
+      "cluster": "multiple-sclerosis"
+    },
+    "musculoskeletal-conditions": {
+      "split": "test",
+      "cluster": "musculoskeletal"
+    },
+    "mycetoma": {
+      "split": "dev",
+      "cluster": "deep-mycoses"
+    },
+    "mycotoxins": {
+      "split": "test",
+      "cluster": "food-chemicals"
+    },
+    "natural-toxins-in-food": {
+      "split": "test",
+      "cluster": "food-chemicals"
+    },
+    "newborn-mortality": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "newborns-reducing-mortality": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "nipah-virus": {
+      "split": "dev",
+      "cluster": "nipah-virus"
+    },
+    "noma": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "noncommunicable-diseases": {
+      "split": "train",
+      "cluster": "noncommunicable-diseases"
+    },
+    "nursing-and-midwifery": {
+      "split": "train",
+      "cluster": "nursing-and-midwifery"
+    },
+    "obesity-and-overweight": {
+      "split": "test",
+      "cluster": "nutrition"
+    },
+    "onchocerciasis": {
+      "split": "train",
+      "cluster": "onchocerciasis"
+    },
+    "one-health": {
+      "split": "test",
+      "cluster": "one-health"
+    },
+    "opioid-overdose": {
+      "split": "train",
+      "cluster": "opioid-overdose"
+    },
+    "oral-contraceptives": {
+      "split": "train",
+      "cluster": "contraception"
+    },
+    "oral-health": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "oropouche-virus-disease": {
+      "split": "test",
+      "cluster": "oropouche-virus-disease"
+    },
+    "osteoarthritis": {
+      "split": "test",
+      "cluster": "musculoskeletal"
+    },
+    "palliative-care": {
+      "split": "train",
+      "cluster": "palliative-care"
+    },
+    "parkinson-disease": {
+      "split": "train",
+      "cluster": "parkinson-disease"
+    },
+    "patient-safety": {
+      "split": "train",
+      "cluster": "health-service-quality"
+    },
+    "pesticide-residues-in-food": {
+      "split": "test",
+      "cluster": "food-chemicals"
+    },
+    "physical-activity": {
+      "split": "train",
+      "cluster": "physical-activity"
+    },
+    "plague": {
+      "split": "dev",
+      "cluster": "plague"
+    },
+    "pneumonia": {
+      "split": "train",
+      "cluster": "pneumonia"
+    },
+    "podoconiosis-non-filarial-lymphoedema": {
+      "split": "train",
+      "cluster": "lymphoedema"
+    },
+    "poliomyelitis": {
+      "split": "train",
+      "cluster": "poliomyelitis"
+    },
+    "polycystic-ovary-syndrome": {
+      "split": "train",
+      "cluster": "polycystic-ovary-syndrome"
+    },
+    "post-covid-19-condition-long-covid": {
+      "split": "train",
+      "cluster": "covid"
+    },
+    "post-traumatic-stress-disorder": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "pre-eclampsia": {
+      "split": "train",
+      "cluster": "maternal-health"
+    },
+    "prequalification-of-medicines-by-who": {
+      "split": "test",
+      "cluster": "medicines"
+    },
+    "preterm-birth": {
+      "split": "dev",
+      "cluster": "child-mortality"
+    },
+    "primary-health-care": {
+      "split": "train",
+      "cluster": "health-financing"
+    },
+    "quality-health-services": {
+      "split": "train",
+      "cluster": "health-service-quality"
+    },
+    "rabies": {
+      "split": "test",
+      "cluster": "rabies-and-bites"
+    },
+    "radon-and-health": {
+      "split": "train",
+      "cluster": "ionizing-radiation"
+    },
+    "refugee-and-migrant-health": {
+      "split": "test",
+      "cluster": "refugee-and-migrant-health"
+    },
+    "refugee-and-migrant-mental-health": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "rehabilitation": {
+      "split": "train",
+      "cluster": "disability"
+    },
+    "respiratory-syncytial-virus-rsv": {
+      "split": "train",
+      "cluster": "respiratory-syncytial-virus-rsv"
+    },
+    "rheumatic-heart-disease": {
+      "split": "train",
+      "cluster": "cardiovascular"
+    },
+    "rheumatoid-arthritis": {
+      "split": "test",
+      "cluster": "musculoskeletal"
+    },
+    "rift-valley-fever": {
+      "split": "train",
+      "cluster": "rift-valley-fever"
+    },
+    "ringworm-tinea": {
+      "split": "dev",
+      "cluster": "ringworm-tinea"
+    },
+    "road-traffic-injuries": {
+      "split": "test",
+      "cluster": "road-traffic-injuries"
+    },
+    "rubella": {
+      "split": "train",
+      "cluster": "rubella"
+    },
+    "salmonella-non-typhoidal": {
+      "split": "test",
+      "cluster": "salmonella-non-typhoidal"
+    },
+    "sand-and-dust-storms": {
+      "split": "train",
+      "cluster": "sand-and-dust-storms"
+    },
+    "sanitation": {
+      "split": "train",
+      "cluster": "wash"
+    },
+    "scabies": {
+      "split": "test",
+      "cluster": "scabies"
+    },
+    "schistosomiasis": {
+      "split": "train",
+      "cluster": "schistosomiasis"
+    },
+    "schizophrenia": {
+      "split": "test",
+      "cluster": "mental-health"
+    },
+    "self-care-health-interventions": {
+      "split": "train",
+      "cluster": "self-care-health-interventions"
+    },
+    "sepsis": {
+      "split": "train",
+      "cluster": "sepsis"
+    },
+    "sexually-transmitted-infections-stis": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "shingles-herpes-zoster": {
+      "split": "train",
+      "cluster": "shingles-herpes-zoster"
+    },
+    "sickle-cell-disease": {
+      "split": "train",
+      "cluster": "sickle-cell-disease"
+    },
+    "snakebite-envenoming": {
+      "split": "train",
+      "cluster": "snakebite-envenoming"
+    },
+    "social-determinants-of-health": {
+      "split": "train",
+      "cluster": "social-determinants-of-health"
+    },
+    "sodium-reduction": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "soil-transmitted-helminth-infections": {
+      "split": "test",
+      "cluster": "soil-transmitted-helminth-infections"
+    },
+    "spinal-cord-injury": {
+      "split": "train",
+      "cluster": "spinal-cord-injury"
+    },
+    "sporotrichosis": {
+      "split": "dev",
+      "cluster": "deep-mycoses"
+    },
+    "stroke": {
+      "split": "train",
+      "cluster": "cardiovascular"
+    },
+    "substandard-and-falsified-medical-products": {
+      "split": "test",
+      "cluster": "medicines"
+    },
+    "sugars-and-dental-caries": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "suicide": {
+      "split": "train",
+      "cluster": "suicide"
+    },
+    "syphilis": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "taeniasis-cysticercosis": {
+      "split": "train",
+      "cluster": "taeniasis-cysticercosis"
+    },
+    "tetanus": {
+      "split": "test",
+      "cluster": "tetanus"
+    },
+    "the-top-10-causes-of-death": {
+      "split": "test",
+      "cluster": "the-top-10-causes-of-death"
+    },
+    "tobacco": {
+      "split": "train",
+      "cluster": "tobacco"
+    },
+    "trachoma": {
+      "split": "train",
+      "cluster": "trachoma"
+    },
+    "trans-fat": {
+      "split": "dev",
+      "cluster": "diet-and-oral-health"
+    },
+    "trichomoniasis": {
+      "split": "train",
+      "cluster": "sti"
+    },
+    "trypanosomiasis-human-african-sleeping-sickness": {
+      "split": "train",
+      "cluster": "trypanosomiasis"
+    },
+    "tuberculosis": {
+      "split": "train",
+      "cluster": "tuberculosis"
+    },
+    "tungiasis": {
+      "split": "train",
+      "cluster": "tungiasis"
+    },
+    "typhoid": {
+      "split": "train",
+      "cluster": "typhoid"
+    },
+    "ultraviolet-radiation": {
+      "split": "test",
+      "cluster": "ultraviolet-radiation"
+    },
+    "universal-health-coverage-uhc": {
+      "split": "train",
+      "cluster": "health-financing"
+    },
+    "urban-health": {
+      "split": "train",
+      "cluster": "urban-health"
+    },
+    "vector-borne-diseases": {
+      "split": "test",
+      "cluster": "vector-borne-diseases"
+    },
+    "violence-against-children": {
+      "split": "dev",
+      "cluster": "violence-against-children"
+    },
+    "violence-against-women": {
+      "split": "dev",
+      "cluster": "violence-against-women"
+    },
+    "west-nile-virus": {
+      "split": "test",
+      "cluster": "west-nile-virus"
+    },
+    "white-phosphorus": {
+      "split": "test",
+      "cluster": "white-phosphorus"
+    },
+    "wildfires-and-health": {
+      "split": "dev",
+      "cluster": "wildfires-and-health"
+    },
+    "yaws": {
+      "split": "train",
+      "cluster": "yaws"
+    },
+    "yellow-fever": {
+      "split": "train",
+      "cluster": "yellow-fever"
+    },
+    "youth-violence": {
+      "split": "dev",
+      "cluster": "violence-against-children"
+    },
+    "zika-virus": {
+      "split": "test",
+      "cluster": "zika-virus"
+    },
+    "zoonoses": {
+      "split": "test",
+      "cluster": "zoonoses"
+    }
+  }
+}

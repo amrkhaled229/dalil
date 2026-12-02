@@ -1,0 +1,57 @@
+{
+  "about": "Related WHO fact sheets that must share a split. Reviewed by hand on 2 Dec 2026 from `dalil splits propose` (shared slug words, title trigram similarity). A sheet in no cluster is a cluster of one. Rule: two sheets are clustered when a question written for one would largely be answered by the other.",
+  "clusters": {
+    "amr": ["antibiotic-resistance", "antimicrobial-resistance"],
+    "cancer": [
+      "breast-cancer", "cancer", "cancer-in-children", "cervical-cancer", "colorectal-cancer",
+      "human-papilloma-virus-and-cancer", "lung-cancer"
+    ],
+    "cardiovascular": ["cardiovascular-diseases-cvds", "heart-attack", "rheumatic-heart-disease", "stroke"],
+    "child-mortality": [
+      "child-mortality-under-5-years", "children-new-threats-to-health", "children-reducing-mortality",
+      "newborn-mortality", "newborns-reducing-mortality", "preterm-birth"
+    ],
+    "climate": ["climate-change-and-health", "climate-change-heat-and-health"],
+    "contraception": ["condoms", "family-planning-contraception", "intrauterine-devices", "oral-contraceptives"],
+    "covid": ["coronavirus-disease-covid-19", "post-covid-19-condition-long-covid"],
+    "deep-mycoses": ["chromoblastomycosis", "mycetoma", "sporotrichosis"],
+    "diet-and-oral-health": [
+      "healthy-diet", "noma", "oral-health", "sodium-reduction", "sugars-and-dental-caries", "trans-fat"
+    ],
+    "disability": ["assistive-technology", "disability-and-health", "rehabilitation"],
+    "filoviruses": ["ebola-disease", "marburg-virus-disease"],
+    "food-chemicals": [
+      "food-additives", "food-safety", "mycotoxins", "natural-toxins-in-food", "pesticide-residues-in-food"
+    ],
+    "health-financing": ["community-based-health-insurance-cbhi", "primary-health-care", "universal-health-coverage-uhc"],
+    "health-service-quality": ["patient-safety", "quality-health-services"],
+    "hepatitis": ["hepatitis-a", "hepatitis-b", "hepatitis-c", "hepatitis-d", "hepatitis-e"],
+    "hiv": ["hiv-aids", "hiv-drug-resistance"],
+    "influenza": ["influenza-avian-and-other-zoonotic", "influenza-seasonal"],
+    "ionizing-radiation": ["ionizing-radiation-and-health-effects", "radon-and-health"],
+    "lymphoedema": ["lymphatic-filariasis", "podoconiosis-non-filarial-lymphoedema"],
+    "maternal-health": ["maternal-mortality", "pre-eclampsia"],
+    "medicines": ["essential-medicines", "prequalification-of-medicines-by-who", "substandard-and-falsified-medical-products"],
+    "mental-health": [
+      "adolescent-mental-health", "anxiety-disorders", "bipolar-disorder", "depression", "mental-disorders",
+      "mental-health-at-work", "mental-health-in-emergencies", "mental-health-of-older-adults",
+      "mental-health-strengthening-our-response", "post-traumatic-stress-disorder",
+      "refugee-and-migrant-mental-health", "schizophrenia"
+    ],
+    "musculoskeletal": [
+      "fragility-fractures", "low-back-pain", "musculoskeletal-conditions", "osteoarthritis", "rheumatoid-arthritis"
+    ],
+    "nutrition": ["malnutrition", "obesity-and-overweight"],
+    "outdoor-and-household-air": ["ambient-outdoor-air-quality-and-health", "household-air-pollution-and-health"],
+    "rabies-and-bites": ["animal-bites", "rabies"],
+    "sti": [
+      "chlamydia", "gonorrhoea-neisseria-gonorrhoeae-infection", "herpes-simplex-virus",
+      "multi-drug-resistant-gonorrhoea", "sexually-transmitted-infections-stis", "syphilis", "trichomoniasis"
+    ],
+    "trypanosomiasis": ["chagas-disease-american-trypanosomiasis", "trypanosomiasis-human-african-sleeping-sickness"],
+    "violence-against-children": [
+      "child-maltreatment", "corporal-punishment-and-health", "violence-against-children", "youth-violence"
+    ],
+    "wash": ["drinking-water", "sanitation"]
+  }
+}
